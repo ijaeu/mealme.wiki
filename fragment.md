@@ -1,6 +1,6 @@
 ### 여러 페이지에 중복되어 쓰이는 부분을 fragment로 만들고 각각의 페이지에 삽입시켜 관리/보수에 용이하게 만들었습니다.
 
-## 헤더
+## header
 Session의 userNumber 혹은 companyNumber가 존재 할 경우 <br>
 로그인/회원가입은 보이지 않고 로그아웃이 보이게 설정 하였습니다.
 
@@ -58,11 +58,11 @@ Session의 userNumber 혹은 companyNumber가 존재 할 경우 <br>
 ```
 </details>
 
-## 사이드바
+## sidebar
 ![sidebar](https://github.com/ijaeu/mealme/assets/126428545/39062dce-d3a8-4b10-ab14-519fc91804ed)
 
-## 퀵메뉴
+## quick manu
 ![quickmanu](https://github.com/ijaeu/mealme/assets/126428545/73a3c319-5512-4057-b08a-1d879924a910)
 
-## 푸터
+## footer
 ![KakaoTalk_Snapshot_20230803_131513](https://github.com/ijaeu/mealme/assets/126428545/0c31f69c-b04d-4c71-99a8-01f9ab793b48)
