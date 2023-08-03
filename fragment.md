@@ -1,5 +1,5 @@
 ## 헤더
-Session의 userNumber 혹은 companyNumber가 존재 할 경우 
+Session의 userNumber 혹은 companyNumber가 존재 할 경우 <br>
 로그인/회원가입은 보이지 않고 로그아웃이 보이게 설정 하였습니다.
 
 ![KakaoTalk_Snapshot_20230803_131422](https://github.com/ijaeu/mealme/assets/126428545/10d3e8a2-50a3-4e4d-b931-e23575fad561)
