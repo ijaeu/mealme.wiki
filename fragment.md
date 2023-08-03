@@ -1,9 +1,4 @@
-안녕하세요 반갑습니다.
-<details>
-<summary>제목입니다</summary>
-
-```
-java
-```
-
-</details>
+# 헤더
+# 사이드바
+# 퀵메뉴
+# 푸터
