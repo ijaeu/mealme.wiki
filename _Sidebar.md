@@ -19,14 +19,16 @@
 </ul>
 <h1>쇼핑몰</h1>
 <ul>
-<li><a href="">게시글 작성</a></li>
+<li><a href="">상품 리스트</a></li>
+<li><a href="">상품 상세보기</a></li>
+<li><a href="">장바구니</a></li>
+<li><a href="">결제하기</a></li>
 
 </ul>
 <h1>관리자 페이지</h1>
 <ul>
-<li><a href="">로그인, 세션체크</a></li>
-<li><a href="">회원관리</a></li>
-<li><a href="">식고수 신청관리</a></li>
+<li><a href="">로그인</a></li>
+
 </ul>
 
 
