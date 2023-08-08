@@ -1,20 +1,23 @@
 <h1><a href="">Home</h1>
-<h1>푸터</h1>
-<details>
-<summary>
-바보멍청이
-</summary>
+<h1>Fragment</h1>
 <ul>
-<li><a href="">안녕</a></li>
+<li><a href="">Fragment</a></li>
 </ul>
-</details>
-<h1>식고수 질문게시판</h1>
+<h1>회원</h1>
 <ul>
-<li><a href="">글목록</a></li>
-<li><a href="">게시글</a></li>
+<li><a href="">로그인</a></li>
+<li><a href="">회원가입</a></li>
+<li><a href="">카카오회원가입</a></li>
+<li><a href="">비밀번호찾기</a></li>
+<li><a href="">회원정보수정</a></li>
+</ul>
+<h1>식단</h1>
+<ul>
+<li><a href="">글 작성하기</a></li>
+<li><a href="">글 읽기</a></li>
 <li><a href="">댓글</a></li>
 </ul>
-<h1>식고수 신청</h1>
+<h1>쇼핑몰</h1>
 <ul>
 <li><a href="">게시글 작성</a></li>
 
