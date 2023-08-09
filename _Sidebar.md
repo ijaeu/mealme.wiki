@@ -1,7 +1,7 @@
 <h1><a href="">Home</h1>
 <h1>Fragment</h1>
 <ul>
-<li><a href="https://github.com/ijaeu/mealme/wiki/fragment">Fragment</a></li>
+<li><a href="https://github.com/ijaeu/mealme/wiki/fragment">fragment</a></li>
 </ul>
 <h1>회원</h1>
 <ul>
