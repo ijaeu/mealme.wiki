@@ -13,8 +13,8 @@
 <h1>식단</h1>
 <ul>
 <li><a href="https://github.com/ijaeu/mealme/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80">마이페이지</a></li>
-<li><a href="https://github.com/ijaeu/mealme/wiki/%EC%8B%9D%EB%8B%A8-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0(%EB%AA%A8%EB%8B%AC)">식단 상세 보기(모달)</a></li>
-<li><a href="https://github.com/ijaeu/mealme/wiki/%EC%8B%9D%EB%8B%A8-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0">식사 작성하기</a></li>
+<li><a href="https://github.com/ijaeu/mealme/wiki/%EC%8B%9D%EB%8B%A8-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0(%EB%AA%A8%EB%8B%AC)">식사 상세 보기(모달)</a></li>
+<li><a href="https://github.com/ijaeu/mealme/wiki/%EC%8B%9D%EB%8B%A8-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0">식사 등록</a></li>
 </ul>
 <h1>쇼핑몰</h1>
 <ul>
