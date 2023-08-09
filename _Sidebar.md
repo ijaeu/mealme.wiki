@@ -13,9 +13,9 @@
 </ul>
 <h1>식단</h1>
 <ul>
-<li><a href="">글 작성하기</a></li>
+<li><a href="">마이페이지</a></li>
 <li><a href="">글 읽기</a></li>
-<li><a href="">댓글</a></li>
+<li><a href="">식사 작성하기</a></li>
 </ul>
 <h1>쇼핑몰</h1>
 <ul>
