@@ -32,6 +32,7 @@
 </ul>
 <h1>나머지</h1>
 <ul>
+<li><a href="https://github.com/ijaeu/mealme/wiki/%EC%95%94%ED%98%B8%ED%99%94">암호화</a></li>
 <li><a href="https://github.com/ijaeu/mealme/wiki/%EC%9D%B8%ED%84%B0%EC%85%89%ED%84%B0">인터셉터</a></li>
 </ul>
 
