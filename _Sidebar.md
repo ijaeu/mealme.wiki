@@ -1,7 +1,10 @@
 <h1><a href="">Home</h1>
 <h1>Fragment</h1>
 <ul>
-<li><a href="https://github.com/ijaeu/mealme/wiki/fragment">fragment</a></li>
+<li><a href="https://github.com/ijaeu/mealme/wiki/fragment">header</a></li>
+<li><a href="https://github.com/ijaeu/mealme/wiki/footer">footer</a></li>
+<li><a href="https://github.com/ijaeu/mealme/wiki/sidebar">sidebar</a></li>
+<li><a href="https://github.com/ijaeu/mealme/wiki/quickManu">quickManu</a></li>
 </ul>
 <h1>회원</h1>
 <ul>
