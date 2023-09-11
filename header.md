@@ -10,7 +10,7 @@ Session의 userNumber 혹은 companyNumber가 존재 할 경우 <br>
 ![KakaoTalk_Snapshot_20230803_131422](https://github.com/ijaeu/mealme/assets/126428545/10d3e8a2-50a3-4e4d-b931-e23575fad561)
 
 <details>
-<summary>상세코드</summary>
+<summary>haeder1.html</summary>
 
 ```java
 <!DOCTYPE html>
